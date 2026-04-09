@@ -31,4 +31,24 @@
 
 1. **Clone the repository or download the folder:**
 ```bash
+git clone https://github.com/Hiroxx-glichter/IZ-OSINT.git
 cd IZ-OSINT
+```
+2. **Install dependencies:**
+```bash
+pip3 install -r requirements.txt --break-system-packages
+```
+3. **Run the tool:**
+```bash
+python3 iz_osint.py
+```
+## 📜 License
+### This project is licensed under the MIT License - see the LICENSE file for details.
+
+## 👤 Credits
+### Lead Developer: Iz4cxz_by
+
+### Framework: IZ HACKING TOOLS SUITE
+
+## 🛡️ Disclaimer
+### This tool was developed for educational purposes and authorized security auditing only. The author is not responsible for any misuse. Always use it in controlled environments with proper authorization.
